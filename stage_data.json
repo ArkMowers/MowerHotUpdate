@@ -1,5 +1,755 @@
 [
   {
+    "id": "UR-1",
+    "name": "嘈杂的天空",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "MATERIAL",
+        "id": "30031",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "MATERIAL",
+        "id": "30061",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "MATERIAL",
+        "id": "30041",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "MATERIAL",
+        "id": "30051",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "MATERIAL",
+        "id": "30021",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "MATERIAL",
+        "id": "30011",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone1",
+    "apCost": 9,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "天空生活展会",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-2",
+    "name": "擅闯者",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "MATERIAL",
+        "id": "30031",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "MATERIAL",
+        "id": "30061",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "MATERIAL",
+        "id": "30041",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "MATERIAL",
+        "id": "30051",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "MATERIAL",
+        "id": "30021",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "MATERIAL",
+        "id": "30011",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone1",
+    "apCost": 9,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "天空生活展会",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-3",
+    "name": "跌落保护",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "MATERIAL",
+        "id": "30022",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "MATERIAL",
+        "id": "30052",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone1",
+    "apCost": 12,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "天空生活展会",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-4",
+    "name": "晴空湍流",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "MATERIAL",
+        "id": "30062",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "MATERIAL",
+        "id": "30052",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone1",
+    "apCost": 12,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "天空生活展会",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-5",
+    "name": "注目礼",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "MATERIAL",
+        "id": "30012",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "MATERIAL",
+        "id": "30022",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone1",
+    "apCost": 12,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "天空生活展会",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-6",
+    "name": "交叉航线",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "MATERIAL",
+        "id": "30033",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone1",
+    "apCost": 21,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "天空生活展会",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-7",
+    "name": "停机坪",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "MATERIAL",
+        "id": "31023",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone1",
+    "apCost": 21,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "天空生活展会",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-8",
+    "name": "栖脚地",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "MATERIAL",
+        "id": "31033",
+        "dropType": "NORMAL"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone1",
+    "apCost": 21,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "天空生活展会",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-EX-1",
+    "name": "特色饮料贩卖机",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone2",
+    "apCost": 10,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "逃离哥伦比亚",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-EX-1 突袭",
+    "name": "特色饮料贩卖机",
+    "drop": [
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone2",
+    "apCost": 10,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "逃离哥伦比亚",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-EX-2",
+    "name": "后半夜餐厅",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone2",
+    "apCost": 10,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "逃离哥伦比亚",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-EX-2 突袭",
+    "name": "后半夜餐厅",
+    "drop": [
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone2",
+    "apCost": 10,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "逃离哥伦比亚",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-EX-3",
+    "name": "除尘体验舱",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone2",
+    "apCost": 15,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "逃离哥伦比亚",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-EX-3 突袭",
+    "name": "除尘体验舱",
+    "drop": [
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone2",
+    "apCost": 15,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "逃离哥伦比亚",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-EX-4",
+    "name": "气球派对",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone2",
+    "apCost": 15,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "逃离哥伦比亚",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-EX-4 突袭",
+    "name": "气球派对",
+    "drop": [
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone2",
+    "apCost": 15,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "逃离哥伦比亚",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-EX-5",
+    "name": "飞行实验室",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone2",
+    "apCost": 15,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "逃离哥伦比亚",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-EX-5 突袭",
+    "name": "飞行实验室",
+    "drop": [
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone2",
+    "apCost": 15,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "逃离哥伦比亚",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-EX-6",
+    "name": "未来种植业",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone2",
+    "apCost": 15,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "逃离哥伦比亚",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-EX-6 突袭",
+    "name": "未来种植业",
+    "drop": [
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone2",
+    "apCost": 15,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "逃离哥伦比亚",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-EX-7",
+    "name": "应急跳台",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone2",
+    "apCost": 20,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "逃离哥伦比亚",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-EX-7 突袭",
+    "name": "应急跳台",
+    "drop": [
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone2",
+    "apCost": 20,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "逃离哥伦比亚",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-EX-8",
+    "name": "天空井",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act47side_token_bottle_rep_1",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone2",
+    "apCost": 20,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "逃离哥伦比亚",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-EX-8 突袭",
+    "name": "天空井",
+    "drop": [
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone2",
+    "apCost": 20,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "逃离哥伦比亚",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
+    "id": "UR-TR-1",
+    "name": "高空适应症",
+    "drop": [
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act47sre_zone1",
+    "apCost": 0,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "未许之地",
+    "subTitle": "天空生活展会",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1797364800,
+      "endTs": 1798228799
+    }
+  },
+  {
     "id": "DS-1",
     "name": "小仙女",
     "drop": [
@@ -353,6 +1103,382 @@
     }
   },
   {
+    "id": "DS-EX-1",
+    "name": "坏巫婆",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act56side_token_gift",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act56side_zone2",
+    "apCost": 10,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1796803200,
+      "endTs": 1797364799
+    }
+  },
+  {
+    "id": "DS-EX-1 突袭",
+    "name": "坏巫婆",
+    "drop": [
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act56side_zone2",
+    "apCost": 10,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1796803200,
+      "endTs": 1797364799
+    }
+  },
+  {
+    "id": "DS-EX-2",
+    "name": "空心洞",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act56side_token_gift",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act56side_zone2",
+    "apCost": 10,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1796803200,
+      "endTs": 1797364799
+    }
+  },
+  {
+    "id": "DS-EX-2 突袭",
+    "name": "空心洞",
+    "drop": [
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act56side_zone2",
+    "apCost": 10,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1796803200,
+      "endTs": 1797364799
+    }
+  },
+  {
+    "id": "DS-EX-3",
+    "name": "红纽扣",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act56side_token_gift",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act56side_zone2",
+    "apCost": 15,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1796803200,
+      "endTs": 1797364799
+    }
+  },
+  {
+    "id": "DS-EX-3 突袭",
+    "name": "红纽扣",
+    "drop": [
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act56side_zone2",
+    "apCost": 15,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1796803200,
+      "endTs": 1797364799
+    }
+  },
+  {
+    "id": "DS-EX-4",
+    "name": "硬纸箱",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act56side_token_gift",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act56side_zone2",
+    "apCost": 15,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1796803200,
+      "endTs": 1797364799
+    }
+  },
+  {
+    "id": "DS-EX-4 突袭",
+    "name": "硬纸箱",
+    "drop": [
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act56side_zone2",
+    "apCost": 15,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1796803200,
+      "endTs": 1797364799
+    }
+  },
+  {
+    "id": "DS-EX-5",
+    "name": "碎弹珠",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act56side_token_gift",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act56side_zone2",
+    "apCost": 15,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1796803200,
+      "endTs": 1797364799
+    }
+  },
+  {
+    "id": "DS-EX-5 突袭",
+    "name": "碎弹珠",
+    "drop": [
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act56side_zone2",
+    "apCost": 15,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1796803200,
+      "endTs": 1797364799
+    }
+  },
+  {
+    "id": "DS-EX-6",
+    "name": "厚毛衣",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act56side_token_gift",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act56side_zone2",
+    "apCost": 15,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1796803200,
+      "endTs": 1797364799
+    }
+  },
+  {
+    "id": "DS-EX-6 突袭",
+    "name": "厚毛衣",
+    "drop": [
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act56side_zone2",
+    "apCost": 15,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1796803200,
+      "endTs": 1797364799
+    }
+  },
+  {
+    "id": "DS-EX-7",
+    "name": "旧挎包",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act56side_token_gift",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act56side_zone2",
+    "apCost": 20,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1796803200,
+      "endTs": 1797364799
+    }
+  },
+  {
+    "id": "DS-EX-7 突袭",
+    "name": "旧挎包",
+    "drop": [
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act56side_zone2",
+    "apCost": 20,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1796803200,
+      "endTs": 1797364799
+    }
+  },
+  {
+    "id": "DS-EX-8",
+    "name": "待继章",
+    "drop": [
+      {
+        "type": "ACTIVITY_ITEM",
+        "id": "act56side_token_gift",
+        "dropType": "COMPLETE"
+      },
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act56side_zone2",
+    "apCost": 20,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1796803200,
+      "endTs": 1797364799
+    }
+  },
+  {
+    "id": "DS-EX-8 突袭",
+    "name": "待继章",
+    "drop": [
+      {
+        "type": "DIAMOND",
+        "id": "4002",
+        "dropType": "COMPLETE"
+      }
+    ],
+    "zoneId": "act56side_zone2",
+    "apCost": 20,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY",
+    "endTs": {
+      "startTs": 1796803200,
+      "endTs": 1797364799
+    }
+  },
+  {
     "id": "DS-TR-1",
     "name": "幻想集",
     "drop": [
@@ -503,6 +1629,182 @@
     "difficulty": "NORMAL",
     "zoneNameSecond": "星星不愿入睡",
     "subTitle": "美梦时间",
+    "stageType": "ACTIVITY"
+  },
+  {
+    "id": "DS-EX-1",
+    "name": "坏巫婆",
+    "drop": null,
+    "zoneId": "act56side_zone2",
+    "apCost": 10,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY"
+  },
+  {
+    "id": "DS-EX-1",
+    "name": "坏巫婆",
+    "drop": null,
+    "zoneId": "act56side_zone2",
+    "apCost": 10,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY"
+  },
+  {
+    "id": "DS-EX-2",
+    "name": "空心洞",
+    "drop": null,
+    "zoneId": "act56side_zone2",
+    "apCost": 10,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY"
+  },
+  {
+    "id": "DS-EX-2",
+    "name": "空心洞",
+    "drop": null,
+    "zoneId": "act56side_zone2",
+    "apCost": 10,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY"
+  },
+  {
+    "id": "DS-EX-3",
+    "name": "红纽扣",
+    "drop": null,
+    "zoneId": "act56side_zone2",
+    "apCost": 15,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY"
+  },
+  {
+    "id": "DS-EX-3",
+    "name": "红纽扣",
+    "drop": null,
+    "zoneId": "act56side_zone2",
+    "apCost": 15,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY"
+  },
+  {
+    "id": "DS-EX-4",
+    "name": "硬纸箱",
+    "drop": null,
+    "zoneId": "act56side_zone2",
+    "apCost": 15,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY"
+  },
+  {
+    "id": "DS-EX-4",
+    "name": "硬纸箱",
+    "drop": null,
+    "zoneId": "act56side_zone2",
+    "apCost": 15,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY"
+  },
+  {
+    "id": "DS-EX-5",
+    "name": "碎弹珠",
+    "drop": null,
+    "zoneId": "act56side_zone2",
+    "apCost": 15,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY"
+  },
+  {
+    "id": "DS-EX-5",
+    "name": "碎弹珠",
+    "drop": null,
+    "zoneId": "act56side_zone2",
+    "apCost": 15,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY"
+  },
+  {
+    "id": "DS-EX-6",
+    "name": "厚毛衣",
+    "drop": null,
+    "zoneId": "act56side_zone2",
+    "apCost": 15,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY"
+  },
+  {
+    "id": "DS-EX-6",
+    "name": "厚毛衣",
+    "drop": null,
+    "zoneId": "act56side_zone2",
+    "apCost": 15,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY"
+  },
+  {
+    "id": "DS-EX-7",
+    "name": "旧挎包",
+    "drop": null,
+    "zoneId": "act56side_zone2",
+    "apCost": 20,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY"
+  },
+  {
+    "id": "DS-EX-7",
+    "name": "旧挎包",
+    "drop": null,
+    "zoneId": "act56side_zone2",
+    "apCost": 20,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY"
+  },
+  {
+    "id": "DS-EX-8",
+    "name": "待继章",
+    "drop": null,
+    "zoneId": "act56side_zone2",
+    "apCost": 20,
+    "difficulty": "NORMAL",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
+    "stageType": "ACTIVITY"
+  },
+  {
+    "id": "DS-EX-8",
+    "name": "待继章",
+    "drop": null,
+    "zoneId": "act56side_zone2",
+    "apCost": 20,
+    "difficulty": "FOUR_STAR",
+    "zoneNameSecond": "星星不愿入睡",
+    "subTitle": "嬉闹惊梦",
     "stageType": "ACTIVITY"
   },
   {
@@ -5316,7 +6618,7 @@
     "id": "UR-ST-1",
     "name": "倒映河水之中",
     "drop": null,
-    "zoneId": "act47side_zone1",
+    "zoneId": "act47sre_zone1",
     "apCost": 0,
     "difficulty": "NORMAL",
     "zoneNameSecond": "未许之地",
@@ -5327,7 +6629,7 @@
     "id": "UR-1",
     "name": "嘈杂的天空",
     "drop": null,
-    "zoneId": "act47side_zone1",
+    "zoneId": "act47sre_zone1",
     "apCost": 9,
     "difficulty": "NORMAL",
     "zoneNameSecond": "未许之地",
@@ -5338,7 +6640,7 @@
     "id": "UR-TR-1",
     "name": "高空适应症",
     "drop": null,
-    "zoneId": "act47side_zone1",
+    "zoneId": "act47sre_zone1",
     "apCost": 0,
     "difficulty": "NORMAL",
     "zoneNameSecond": "未许之地",
@@ -5349,7 +6651,7 @@
     "id": "UR-2",
     "name": "擅闯者",
     "drop": null,
-    "zoneId": "act47side_zone1",
+    "zoneId": "act47sre_zone1",
     "apCost": 9,
     "difficulty": "NORMAL",
     "zoneNameSecond": "未许之地",
@@ -5360,7 +6662,7 @@
     "id": "UR-3",
     "name": "跌落保护",
     "drop": null,
-    "zoneId": "act47side_zone1",
+    "zoneId": "act47sre_zone1",
     "apCost": 12,
     "difficulty": "NORMAL",
     "zoneNameSecond": "未许之地",
@@ -5371,7 +6673,7 @@
     "id": "UR-4",
     "name": "晴空湍流",
     "drop": null,
-    "zoneId": "act47side_zone1",
+    "zoneId": "act47sre_zone1",
     "apCost": 12,
     "difficulty": "NORMAL",
     "zoneNameSecond": "未许之地",
@@ -5382,7 +6684,7 @@
     "id": "UR-ST-2",
     "name": "试飞日",
     "drop": null,
-    "zoneId": "act47side_zone1",
+    "zoneId": "act47sre_zone1",
     "apCost": 0,
     "difficulty": "NORMAL",
     "zoneNameSecond": "未许之地",
@@ -5393,7 +6695,7 @@
     "id": "UR-5",
     "name": "注目礼",
     "drop": null,
-    "zoneId": "act47side_zone1",
+    "zoneId": "act47sre_zone1",
     "apCost": 12,
     "difficulty": "NORMAL",
     "zoneNameSecond": "未许之地",
@@ -5404,7 +6706,7 @@
     "id": "UR-6",
     "name": "交叉航线",
     "drop": null,
-    "zoneId": "act47side_zone1",
+    "zoneId": "act47sre_zone1",
     "apCost": 21,
     "difficulty": "NORMAL",
     "zoneNameSecond": "未许之地",
@@ -5415,7 +6717,7 @@
     "id": "UR-7",
     "name": "停机坪",
     "drop": null,
-    "zoneId": "act47side_zone1",
+    "zoneId": "act47sre_zone1",
     "apCost": 21,
     "difficulty": "NORMAL",
     "zoneNameSecond": "未许之地",
@@ -5426,7 +6728,7 @@
     "id": "UR-8",
     "name": "栖脚地",
     "drop": null,
-    "zoneId": "act47side_zone1",
+    "zoneId": "act47sre_zone1",
     "apCost": 21,
     "difficulty": "NORMAL",
     "zoneNameSecond": "未许之地",
@@ -5437,7 +6739,7 @@
     "id": "UR-ST-3",
     "name": "复航",
     "drop": null,
-    "zoneId": "act47side_zone1",
+    "zoneId": "act47sre_zone1",
     "apCost": 0,
     "difficulty": "NORMAL",
     "zoneNameSecond": "未许之地",
@@ -5448,7 +6750,7 @@
     "id": "UR-EX-1",
     "name": "特色饮料贩卖机",
     "drop": null,
-    "zoneId": "act47side_zone2",
+    "zoneId": "act47sre_zone2",
     "apCost": 10,
     "difficulty": "NORMAL",
     "zoneNameSecond": "未许之地",
@@ -5459,7 +6761,7 @@
     "id": "UR-EX-1",
     "name": "特色饮料贩卖机",
     "drop": null,
-    "zoneId": "act47side_zone2",
+    "zoneId": "act47sre_zone2",
     "apCost": 10,
     "difficulty": "FOUR_STAR",
     "zoneNameSecond": "未许之地",
@@ -5470,7 +6772,7 @@
     "id": "UR-EX-2",
     "name": "后半夜餐厅",
     "drop": null,
-    "zoneId": "act47side_zone2",
+    "zoneId": "act47sre_zone2",
     "apCost": 10,
     "difficulty": "NORMAL",
     "zoneNameSecond": "未许之地",
@@ -5481,7 +6783,7 @@
     "id": "UR-EX-2",
     "name": "后半夜餐厅",
     "drop": null,
-    "zoneId": "act47side_zone2",
+    "zoneId": "act47sre_zone2",
     "apCost": 10,
     "difficulty": "FOUR_STAR",
     "zoneNameSecond": "未许之地",
@@ -5492,7 +6794,7 @@
     "id": "UR-EX-3",
     "name": "除尘体验舱",
     "drop": null,
-    "zoneId": "act47side_zone2",
+    "zoneId": "act47sre_zone2",
     "apCost": 15,
     "difficulty": "NORMAL",
     "zoneNameSecond": "未许之地",
@@ -5503,7 +6805,7 @@
     "id": "UR-EX-3",
     "name": "除尘体验舱",
     "drop": null,
-    "zoneId": "act47side_zone2",
+    "zoneId": "act47sre_zone2",
     "apCost": 15,
     "difficulty": "FOUR_STAR",
     "zoneNameSecond": "未许之地",
@@ -5514,7 +6816,7 @@
     "id": "UR-EX-4",
     "name": "气球派对",
     "drop": null,
-    "zoneId": "act47side_zone2",
+    "zoneId": "act47sre_zone2",
     "apCost": 15,
     "difficulty": "NORMAL",
     "zoneNameSecond": "未许之地",
@@ -5525,7 +6827,7 @@
     "id": "UR-EX-4",
     "name": "气球派对",
     "drop": null,
-    "zoneId": "act47side_zone2",
+    "zoneId": "act47sre_zone2",
     "apCost": 15,
     "difficulty": "FOUR_STAR",
     "zoneNameSecond": "未许之地",
@@ -5536,7 +6838,7 @@
     "id": "UR-EX-5",
     "name": "飞行实验室",
     "drop": null,
-    "zoneId": "act47side_zone2",
+    "zoneId": "act47sre_zone2",
     "apCost": 15,
     "difficulty": "NORMAL",
     "zoneNameSecond": "未许之地",
@@ -5547,7 +6849,7 @@
     "id": "UR-EX-5",
     "name": "飞行实验室",
     "drop": null,
-    "zoneId": "act47side_zone2",
+    "zoneId": "act47sre_zone2",
     "apCost": 15,
     "difficulty": "FOUR_STAR",
     "zoneNameSecond": "未许之地",
@@ -5558,7 +6860,7 @@
     "id": "UR-EX-6",
     "name": "未来种植业",
     "drop": null,
-    "zoneId": "act47side_zone2",
+    "zoneId": "act47sre_zone2",
     "apCost": 15,
     "difficulty": "NORMAL",
     "zoneNameSecond": "未许之地",
@@ -5569,7 +6871,7 @@
     "id": "UR-EX-6",
     "name": "未来种植业",
     "drop": null,
-    "zoneId": "act47side_zone2",
+    "zoneId": "act47sre_zone2",
     "apCost": 15,
     "difficulty": "FOUR_STAR",
     "zoneNameSecond": "未许之地",
@@ -5580,7 +6882,7 @@
     "id": "UR-EX-7",
     "name": "应急跳台",
     "drop": null,
-    "zoneId": "act47side_zone2",
+    "zoneId": "act47sre_zone2",
     "apCost": 20,
     "difficulty": "NORMAL",
     "zoneNameSecond": "未许之地",
@@ -5591,7 +6893,7 @@
     "id": "UR-EX-7",
     "name": "应急跳台",
     "drop": null,
-    "zoneId": "act47side_zone2",
+    "zoneId": "act47sre_zone2",
     "apCost": 20,
     "difficulty": "FOUR_STAR",
     "zoneNameSecond": "未许之地",
@@ -5602,7 +6904,7 @@
     "id": "UR-EX-8",
     "name": "天空井",
     "drop": null,
-    "zoneId": "act47side_zone2",
+    "zoneId": "act47sre_zone2",
     "apCost": 20,
     "difficulty": "NORMAL",
     "zoneNameSecond": "未许之地",
@@ -5613,7 +6915,7 @@
     "id": "UR-EX-8",
     "name": "天空井",
     "drop": null,
-    "zoneId": "act47side_zone2",
+    "zoneId": "act47sre_zone2",
     "apCost": 20,
     "difficulty": "FOUR_STAR",
     "zoneNameSecond": "未许之地",
